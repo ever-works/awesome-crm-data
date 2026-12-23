@@ -18,7 +18,7 @@ Free plan for one person with 250 records. Paid plans are billed monthly per act
 
 ## Deployment
 
-Managed cloud with the database in Frankfurt, or self-hosted for free with Docker and PostgreSQL. The self-hosted edition has no inbox, connected calendars or Mate. The code is under the Sustainable Use License, which is source-available and not an OSI-approved open source licence.
+Managed cloud with the database in Frankfurt, or self-hosted for free with Docker and PostgreSQL. The self-hosted edition has no inbox, connected calendars or Mate. The code is under the Sustainable Use License, which is source-available and not an OSI-approved open source licence; the `ee/` directory needs a separate commercial licence.
 
 ## Links
 
