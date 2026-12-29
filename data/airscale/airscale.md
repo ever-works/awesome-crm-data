@@ -1,6 +1,6 @@
 ## Overview
 
-Airscale is a B2B lead generation and data enrichment platform, not a CRM. It builds targeted prospect lists, finds verified emails and phone numbers, and enriches leads using 30+ data providers and AI research tools. Enriched leads can be exported to CRMs such as HubSpot and Attio, or to outreach tools such as Smartlead, lemlist and Instantly. It includes a REST API and a remote MCP server with 45 tools for use from AI assistants.
+Airscale is a B2B lead generation and data enrichment platform, not a CRM. It builds targeted prospect lists, finds verified emails and phone numbers, and enriches leads using 50+ data providers and AI research tools. Enriched leads can be exported to CRMs such as HubSpot and Attio, or to outreach tools such as Smartlead, lemlist and Instantly. It includes a REST API and a remote MCP server with 45 tools for use from AI assistants.
 
 ## Pricing
 
