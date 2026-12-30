@@ -1,6 +1,6 @@
 ## Overview
 
-Meetzy is a sales CRM for small teams that sell by email and WhatsApp. Conversations open beside the contact, the deal and the tasks, and a list shows who wrote and still has no answer. It is available in English, Spanish and French, on the web, Mac, Windows and iPhone.
+Meetzy is a sales CRM for small teams that sell by email and WhatsApp. Conversations open beside the contact, the deal and the tasks, and a list shows who wrote and still has no answer. It is available in English and Spanish, on the web, Mac, Windows and iPhone.
 
 ## Features
 
@@ -15,7 +15,7 @@ It has no Android app, no phone dialer and no text messages. WhatsApp connects a
 
 ## Pricing
 
-Free plan for one person with 100 contacts, no card. Paid plans have one price for the whole team: Starter $39 a month for up to 3 people, Growth $99, Scale $299. The trial lasts 14 days, without a card.
+Free plan for one person with 100 contacts, without email or WhatsApp, no card. Paid plans have one price for the whole team: Starter $39 a month for up to 3 people, Growth $99, Scale $299. The trial lasts 14 days, without a card.
 
 ## Deployment
 

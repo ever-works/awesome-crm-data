@@ -14,7 +14,7 @@ icon_url: https://icons.duckduckgo.com/ip3/www.meetzy.ai.ico
 markdown: |-
   ## Overview
 
-  Meetzy is a sales CRM for small teams that sell by email and WhatsApp. Conversations open beside the contact, the deal and the tasks, and a list shows who wrote and still has no answer. It is available in English, Spanish and French, on the web, Mac, Windows and iPhone.
+  Meetzy is a sales CRM for small teams that sell by email and WhatsApp. Conversations open beside the contact, the deal and the tasks, and a list shows who wrote and still has no answer. It is available in English and Spanish, on the web, Mac, Windows and iPhone.
 
   ## Features
 
@@ -29,7 +29,7 @@ markdown: |-
 
   ## Pricing
 
-  Free plan for one person with 100 contacts, no card. Paid plans have one price for the whole team: Starter $39 a month for up to 3 people, Growth $99, Scale $299. The trial lasts 14 days, without a card.
+  Free plan for one person with 100 contacts, without email or WhatsApp, no card. Paid plans have one price for the whole team: Starter $39 a month for up to 3 people, Growth $99, Scale $299. The trial lasts 14 days, without a card.
 
   ## Deployment
 
@@ -40,4 +40,4 @@ markdown: |-
   - Website: <https://www.meetzy.ai>
   - Pricing: <https://www.meetzy.ai/pricing>
   - Documentation: <https://www.meetzy.ai/docs>
-updated_at: "2026-12-30 01:20"
+updated_at: "2026-12-30 08:12"
