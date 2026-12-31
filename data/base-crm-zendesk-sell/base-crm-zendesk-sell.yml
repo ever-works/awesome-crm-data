@@ -16,10 +16,8 @@ markdown: >-
   Base CRM, acquired by Zendesk and now marketed as Zendesk Sell, is a sales CRM
   platform launched in 2009. It helps sales teams manage leads, contacts, and
   deals through a web-based interface and mobile applications.
-  Zendesk is retiring Sell on August 31, 2027. [Zendesk's
-  notice](https://support.zendesk.com/hc/en-us/articles/9591462550042-Announcing-the-retiring-of-Zendesk-Sell)
-  says Sell data will be deleted when a subscription ends or starting on that
-  date, whichever comes first.
+  Zendesk is retiring Sell on August 31, 2027 ([Zendesk's
+  notice](https://support.zendesk.com/hc/en-us/articles/9591462550042-Announcing-the-retiring-of-Zendesk-Sell)).
 
 
   ## Features
@@ -76,4 +74,4 @@ brand: Zendesk
 brand_logo_url: https://www.zendesk.com/images/sell/logo.svg
 images:
   - https://www.zendesk.com/images/sell/screenshot.png
-updated_at: 2026-12-30 17:43
+updated_at: 2026-12-31 08:12
