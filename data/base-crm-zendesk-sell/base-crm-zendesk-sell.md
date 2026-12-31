@@ -1,6 +1,6 @@
 ## Overview
 
-Base CRM, acquired by Zendesk and now marketed as Zendesk Sell, is a sales CRM platform launched in 2009. It helps sales teams manage leads, contacts, and deals through a web-based interface and mobile applications.
+Base CRM, acquired by Zendesk and now marketed as Zendesk Sell, is a sales CRM platform launched in 2009. It helps sales teams manage leads, contacts, and deals through a web-based interface and mobile applications. Zendesk is retiring Sell on August 31, 2027 ([Zendesk's notice](https://support.zendesk.com/hc/en-us/articles/9591462550042-Announcing-the-retiring-of-Zendesk-Sell)).
 
 ## Features
 
